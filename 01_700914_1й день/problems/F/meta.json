@@ -1,0 +1,22 @@
+{
+  "contestId": "700914",
+  "contestTitle": "1й день",
+  "contestStart": "29.06.2026\n11:05",
+  "contestEnd": "2026-06-29 13:05:00",
+  "index": "F",
+  "title": "Не 76-я задача на поддеревья",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/problem/F",
+  "solved": true,
+  "solvedAt": "29.06.2026 12:14",
+  "solvedKind": "contest",
+  "points": 3,
+  "submission": {
+    "id": "380572823",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/submission/380572823",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "218 мс",
+    "memory": "0 КБ",
+    "solutionFile": "solution_380572823.cpp"
+  }
+}

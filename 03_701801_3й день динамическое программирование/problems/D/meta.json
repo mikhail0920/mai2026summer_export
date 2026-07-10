@@ -1,0 +1,22 @@
+{
+  "contestId": "701801",
+  "contestTitle": "3й день динамическое программирование",
+  "contestStart": "02.07.2026\n12:30",
+  "contestEnd": "2026-07-02 14:30:00",
+  "index": "D",
+  "title": "Диггер",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701801/problem/D",
+  "solved": true,
+  "solvedAt": "10.07.2026 16:50",
+  "solvedKind": "upsolving",
+  "points": 1,
+  "submission": {
+    "id": "381984760",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701801/submission/381984760",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "46 мс",
+    "memory": "100 КБ",
+    "solutionFile": "solution_381984760.cpp"
+  }
+}

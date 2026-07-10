@@ -1,0 +1,22 @@
+{
+  "contestId": "701092",
+  "contestTitle": "4й день",
+  "contestStart": "03.07.2026\n10:00",
+  "contestEnd": "2026-07-03 12:00:00",
+  "index": "C",
+  "title": "Перестановка",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701092/problem/C",
+  "solved": true,
+  "solvedAt": "03.07.2026 10:53",
+  "solvedKind": "contest",
+  "points": 3,
+  "submission": {
+    "id": "381105568",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701092/submission/381105568",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "78 мс",
+    "memory": "0 КБ",
+    "solutionFile": "solution_381105568.cpp"
+  }
+}

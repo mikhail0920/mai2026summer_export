@@ -1,0 +1,22 @@
+{
+  "contestId": "701801",
+  "contestTitle": "3й день динамическое программирование",
+  "contestStart": "02.07.2026\n12:30",
+  "contestEnd": "2026-07-02 14:30:00",
+  "index": "E",
+  "title": "Преобразуй число",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701801/problem/E",
+  "solved": true,
+  "solvedAt": "10.07.2026 16:57",
+  "solvedKind": "upsolving",
+  "points": 1,
+  "submission": {
+    "id": "381985697",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701801/submission/381985697",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "109 мс",
+    "memory": "156600 КБ",
+    "solutionFile": "solution_381985697.cpp"
+  }
+}

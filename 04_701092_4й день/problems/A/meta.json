@@ -1,0 +1,22 @@
+{
+  "contestId": "701092",
+  "contestTitle": "4й день",
+  "contestStart": "03.07.2026\n10:00",
+  "contestEnd": "2026-07-03 12:00:00",
+  "index": "A",
+  "title": "Связка бананов",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701092/problem/A",
+  "solved": true,
+  "solvedAt": "03.07.2026 10:43",
+  "solvedKind": "contest",
+  "points": 3,
+  "submission": {
+    "id": "381104572",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701092/submission/381104572",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "31 мс",
+    "memory": "0 КБ",
+    "solutionFile": "solution_381104572.cpp"
+  }
+}

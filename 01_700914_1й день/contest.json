@@ -1,0 +1,180 @@
+{
+  "id": "700914",
+  "title": "1й день",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914",
+  "start": "29.06.2026\n11:05",
+  "duration": "02:00",
+  "end": "2026-06-29 13:05:00",
+  "solvedOnContestList": 7,
+  "totalOnContestList": 8,
+  "problems": [
+    {
+      "contestId": "700914",
+      "contestTitle": "1й день",
+      "contestStart": "29.06.2026\n11:05",
+      "contestEnd": "2026-06-29 13:05:00",
+      "index": "A",
+      "title": "76-я задача на целые числа",
+      "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/problem/A",
+      "solved": true,
+      "solvedAt": "29.06.2026 11:12",
+      "solvedKind": "contest",
+      "points": 3,
+      "submission": {
+        "id": "380566838",
+        "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/submission/380566838",
+        "language": "C++20 (GCC 13-64)",
+        "verdict": "Полное решение",
+        "time": "15 мс",
+        "memory": "0 КБ",
+        "solutionFile": "solution_380566838.cpp"
+      }
+    },
+    {
+      "contestId": "700914",
+      "contestTitle": "1й день",
+      "contestStart": "29.06.2026\n11:05",
+      "contestEnd": "2026-06-29 13:05:00",
+      "index": "B",
+      "title": "76-я задача про 6-7 целых чисел",
+      "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/problem/B",
+      "solved": true,
+      "solvedAt": "29.06.2026 11:19",
+      "solvedKind": "contest",
+      "points": 3,
+      "submission": {
+        "id": "380567551",
+        "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/submission/380567551",
+        "language": "C++20 (GCC 13-64)",
+        "verdict": "Полное решение",
+        "time": "62 мс",
+        "memory": "0 КБ",
+        "solutionFile": "solution_380567551.cpp"
+      }
+    },
+    {
+      "contestId": "700914",
+      "contestTitle": "1й день",
+      "contestStart": "29.06.2026\n11:05",
+      "contestEnd": "2026-06-29 13:05:00",
+      "index": "C",
+      "title": "76-я задача на перестановки",
+      "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/problem/C",
+      "solved": true,
+      "solvedAt": "29.06.2026 12:58",
+      "solvedKind": "contest",
+      "points": 3,
+      "submission": {
+        "id": "380577116",
+        "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/submission/380577116",
+        "language": "C++20 (GCC 13-64)",
+        "verdict": "Полное решение",
+        "time": "62 мс",
+        "memory": "0 КБ",
+        "solutionFile": "solution_380577116.cpp"
+      }
+    },
+    {
+      "contestId": "700914",
+      "contestTitle": "1й день",
+      "contestStart": "29.06.2026\n11:05",
+      "contestEnd": "2026-06-29 13:05:00",
+      "index": "D",
+      "title": "76-я задача на OEIS",
+      "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/problem/D",
+      "solved": true,
+      "solvedAt": "29.06.2026 11:37",
+      "solvedKind": "contest",
+      "points": 3,
+      "submission": {
+        "id": "380569449",
+        "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/submission/380569449",
+        "language": "C++20 (GCC 13-64)",
+        "verdict": "Полное решение",
+        "time": "62 мс",
+        "memory": "0 КБ",
+        "solutionFile": "solution_380569449.cpp"
+      }
+    },
+    {
+      "contestId": "700914",
+      "contestTitle": "1й день",
+      "contestStart": "29.06.2026\n11:05",
+      "contestEnd": "2026-06-29 13:05:00",
+      "index": "E",
+      "title": "Не 76-я задача не про XOR",
+      "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/problem/E",
+      "solved": true,
+      "solvedAt": "29.06.2026 11:54",
+      "solvedKind": "contest",
+      "points": 3,
+      "submission": {
+        "id": "380571107",
+        "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/submission/380571107",
+        "language": "C++20 (GCC 13-64)",
+        "verdict": "Полное решение",
+        "time": "31 мс",
+        "memory": "0 КБ",
+        "solutionFile": "solution_380571107.cpp"
+      }
+    },
+    {
+      "contestId": "700914",
+      "contestTitle": "1й день",
+      "contestStart": "29.06.2026\n11:05",
+      "contestEnd": "2026-06-29 13:05:00",
+      "index": "F",
+      "title": "Не 76-я задача на поддеревья",
+      "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/problem/F",
+      "solved": true,
+      "solvedAt": "29.06.2026 12:14",
+      "solvedKind": "contest",
+      "points": 3,
+      "submission": {
+        "id": "380572823",
+        "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/submission/380572823",
+        "language": "C++20 (GCC 13-64)",
+        "verdict": "Полное решение",
+        "time": "218 мс",
+        "memory": "0 КБ",
+        "solutionFile": "solution_380572823.cpp"
+      }
+    },
+    {
+      "contestId": "700914",
+      "contestTitle": "1й день",
+      "contestStart": "29.06.2026\n11:05",
+      "contestEnd": "2026-06-29 13:05:00",
+      "index": "G",
+      "title": "77-я задача про дерево?",
+      "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/problem/G",
+      "solved": true,
+      "solvedAt": "29.06.2026 12:54",
+      "solvedKind": "contest",
+      "points": 3,
+      "submission": {
+        "id": "380576643",
+        "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/submission/380576643",
+        "language": "C++20 (GCC 13-64)",
+        "verdict": "Полное решение",
+        "time": "125 мс",
+        "memory": "0 КБ",
+        "solutionFile": "solution_380576643.cpp"
+      }
+    },
+    {
+      "contestId": "700914",
+      "contestTitle": "1й день",
+      "contestStart": "29.06.2026\n11:05",
+      "contestEnd": "2026-06-29 13:05:00",
+      "index": "H",
+      "title": "76-я итерация \"Считать всегда весело\"",
+      "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/problem/H",
+      "solved": false,
+      "solvedAt": null,
+      "solvedKind": null,
+      "points": 0,
+      "submission": null
+    }
+  ]
+}

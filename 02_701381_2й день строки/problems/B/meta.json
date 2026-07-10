@@ -1,0 +1,22 @@
+{
+  "contestId": "701381",
+  "contestTitle": "2й день строки",
+  "contestStart": "30.06.2026\n13:00",
+  "contestEnd": "2026-06-30 15:00:00",
+  "index": "B",
+  "title": "Период строки",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381/problem/B",
+  "solved": true,
+  "solvedAt": "30.06.2026 13:39",
+  "solvedKind": "contest",
+  "points": 3,
+  "submission": {
+    "id": "380682033",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381/submission/380682033",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "203 мс",
+    "memory": "7700 КБ",
+    "solutionFile": "solution_380682033.cpp"
+  }
+}

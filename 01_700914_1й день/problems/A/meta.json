@@ -1,0 +1,22 @@
+{
+  "contestId": "700914",
+  "contestTitle": "1й день",
+  "contestStart": "29.06.2026\n11:05",
+  "contestEnd": "2026-06-29 13:05:00",
+  "index": "A",
+  "title": "76-я задача на целые числа",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/problem/A",
+  "solved": true,
+  "solvedAt": "29.06.2026 11:12",
+  "solvedKind": "contest",
+  "points": 3,
+  "submission": {
+    "id": "380566838",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/submission/380566838",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "15 мс",
+    "memory": "0 КБ",
+    "solutionFile": "solution_380566838.cpp"
+  }
+}

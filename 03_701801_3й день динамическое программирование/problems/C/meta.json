@@ -1,0 +1,22 @@
+{
+  "contestId": "701801",
+  "contestTitle": "3й день динамическое программирование",
+  "contestStart": "02.07.2026\n12:30",
+  "contestEnd": "2026-07-02 14:30:00",
+  "index": "C",
+  "title": "Черепашка и опасности",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701801/problem/C",
+  "solved": true,
+  "solvedAt": "10.07.2026 16:28",
+  "solvedKind": "upsolving",
+  "points": 1,
+  "submission": {
+    "id": "381982073",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701801/submission/381982073",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "250 мс",
+    "memory": "1000 КБ",
+    "solutionFile": "solution_381982073.cpp"
+  }
+}

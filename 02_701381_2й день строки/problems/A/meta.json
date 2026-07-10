@@ -1,0 +1,22 @@
+{
+  "contestId": "701381",
+  "contestTitle": "2й день строки",
+  "contestStart": "30.06.2026\n13:00",
+  "contestEnd": "2026-06-30 15:00:00",
+  "index": "A",
+  "title": "Мечта Хрямзика",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381/problem/A",
+  "solved": true,
+  "solvedAt": "30.06.2026 13:05",
+  "solvedKind": "contest",
+  "points": 3,
+  "submission": {
+    "id": "380678767",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381/submission/380678767",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "421 мс",
+    "memory": "0 КБ",
+    "solutionFile": "solution_380678767.cpp"
+  }
+}

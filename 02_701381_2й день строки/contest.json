@@ -1,0 +1,142 @@
+{
+  "id": "701381",
+  "title": "2й день строки",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381",
+  "start": "30.06.2026\n13:00",
+  "duration": "02:00",
+  "end": "2026-06-30 15:00:00",
+  "solvedOnContestList": 4,
+  "totalOnContestList": 7,
+  "problems": [
+    {
+      "contestId": "701381",
+      "contestTitle": "2й день строки",
+      "contestStart": "30.06.2026\n13:00",
+      "contestEnd": "2026-06-30 15:00:00",
+      "index": "A",
+      "title": "Мечта Хрямзика",
+      "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381/problem/A",
+      "solved": true,
+      "solvedAt": "30.06.2026 13:05",
+      "solvedKind": "contest",
+      "points": 3,
+      "submission": {
+        "id": "380678767",
+        "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381/submission/380678767",
+        "language": "C++20 (GCC 13-64)",
+        "verdict": "Полное решение",
+        "time": "421 мс",
+        "memory": "0 КБ",
+        "solutionFile": "solution_380678767.cpp"
+      }
+    },
+    {
+      "contestId": "701381",
+      "contestTitle": "2й день строки",
+      "contestStart": "30.06.2026\n13:00",
+      "contestEnd": "2026-06-30 15:00:00",
+      "index": "B",
+      "title": "Период строки",
+      "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381/problem/B",
+      "solved": true,
+      "solvedAt": "30.06.2026 13:39",
+      "solvedKind": "contest",
+      "points": 3,
+      "submission": {
+        "id": "380682033",
+        "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381/submission/380682033",
+        "language": "C++20 (GCC 13-64)",
+        "verdict": "Полное решение",
+        "time": "203 мс",
+        "memory": "7700 КБ",
+        "solutionFile": "solution_380682033.cpp"
+      }
+    },
+    {
+      "contestId": "701381",
+      "contestTitle": "2й день строки",
+      "contestStart": "30.06.2026\n13:00",
+      "contestEnd": "2026-06-30 15:00:00",
+      "index": "C",
+      "title": "Особый префикс",
+      "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381/problem/C",
+      "solved": true,
+      "solvedAt": "30.06.2026 14:06",
+      "solvedKind": "contest",
+      "points": 3,
+      "submission": {
+        "id": "380684689",
+        "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381/submission/380684689",
+        "language": "C++20 (GCC 13-64)",
+        "verdict": "Полное решение",
+        "time": "125 мс",
+        "memory": "11800 КБ",
+        "solutionFile": "solution_380684689.cpp"
+      }
+    },
+    {
+      "contestId": "701381",
+      "contestTitle": "2й день строки",
+      "contestStart": "30.06.2026\n13:00",
+      "contestEnd": "2026-06-30 15:00:00",
+      "index": "D",
+      "title": "Количество различных подстрок",
+      "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381/problem/D",
+      "solved": false,
+      "solvedAt": null,
+      "solvedKind": null,
+      "points": 0,
+      "submission": null
+    },
+    {
+      "contestId": "701381",
+      "contestTitle": "2й день строки",
+      "contestStart": "30.06.2026\n13:00",
+      "contestEnd": "2026-06-30 15:00:00",
+      "index": "E",
+      "title": "Самая ценная строка",
+      "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381/problem/E",
+      "solved": true,
+      "solvedAt": "30.06.2026 14:36",
+      "solvedKind": "contest",
+      "points": 3,
+      "submission": {
+        "id": "380687696",
+        "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381/submission/380687696",
+        "language": "C++20 (GCC 13-64)",
+        "verdict": "Полное решение",
+        "time": "62 мс",
+        "memory": "100 КБ",
+        "solutionFile": "solution_380687696.cpp"
+      }
+    },
+    {
+      "contestId": "701381",
+      "contestTitle": "2й день строки",
+      "contestStart": "30.06.2026\n13:00",
+      "contestEnd": "2026-06-30 15:00:00",
+      "index": "F",
+      "title": "Исключающе минимальный максимум",
+      "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381/problem/F",
+      "solved": false,
+      "solvedAt": null,
+      "solvedKind": null,
+      "points": 0,
+      "submission": null
+    },
+    {
+      "contestId": "701381",
+      "contestTitle": "2й день строки",
+      "contestStart": "30.06.2026\n13:00",
+      "contestEnd": "2026-06-30 15:00:00",
+      "index": "G",
+      "title": "Друзья по никнейму",
+      "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701381/problem/G",
+      "solved": false,
+      "solvedAt": null,
+      "solvedKind": null,
+      "points": 0,
+      "submission": null
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "contestId": "702867",
+  "contestTitle": "6й день динамика по профилю, динамика по подмножествам",
+  "contestStart": "08.07.2026\n12:10",
+  "contestEnd": "2026-07-08 14:10:00",
+  "index": "A",
+  "title": "Максимальный xor",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/702867/problem/A",
+  "solved": true,
+  "solvedAt": "08.07.2026 13:42",
+  "solvedKind": "contest",
+  "points": 3,
+  "submission": {
+    "id": "381708007",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/702867/submission/381708007",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "93 мс",
+    "memory": "100 КБ",
+    "solutionFile": "solution_381708007.cpp"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "contestId": "701801",
+  "contestTitle": "3й день динамическое программирование",
+  "contestStart": "02.07.2026\n12:30",
+  "contestEnd": "2026-07-02 14:30:00",
+  "index": "B",
+  "title": "Непростой кузнечик",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701801/problem/B",
+  "solved": true,
+  "solvedAt": "10.07.2026 15:38",
+  "solvedKind": "upsolving",
+  "points": 1,
+  "submission": {
+    "id": "381975466",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701801/submission/381975466",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "281 мс",
+    "memory": "7800 КБ",
+    "solutionFile": "solution_381975466.cpp"
+  }
+}

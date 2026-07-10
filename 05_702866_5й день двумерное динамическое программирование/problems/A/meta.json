@@ -1,0 +1,22 @@
+{
+  "contestId": "702866",
+  "contestTitle": "5й день двумерное динамическое программирование",
+  "contestStart": "07.07.2026\n11:40",
+  "contestEnd": "2026-07-07 13:40:00",
+  "index": "A",
+  "title": "Аудитория 667",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/702866/problem/A",
+  "solved": true,
+  "solvedAt": "07.07.2026 12:13",
+  "solvedKind": "contest",
+  "points": 3,
+  "submission": {
+    "id": "381581034",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/702866/submission/381581034",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "62 мс",
+    "memory": "0 КБ",
+    "solutionFile": "solution_381581034.cpp"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "contestId": "702866",
+  "contestTitle": "5й день двумерное динамическое программирование",
+  "contestStart": "07.07.2026\n11:40",
+  "contestEnd": "2026-07-07 13:40:00",
+  "index": "B",
+  "title": "Кузнечик",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/702866/problem/B",
+  "solved": true,
+  "solvedAt": "07.07.2026 12:29",
+  "solvedKind": "contest",
+  "points": 3,
+  "submission": {
+    "id": "381582789",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/702866/submission/381582789",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "46 мс",
+    "memory": "7900 КБ",
+    "solutionFile": "solution_381582789.cpp"
+  }
+}

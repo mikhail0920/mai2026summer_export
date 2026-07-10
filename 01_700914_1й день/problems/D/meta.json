@@ -1,0 +1,22 @@
+{
+  "contestId": "700914",
+  "contestTitle": "1й день",
+  "contestStart": "29.06.2026\n11:05",
+  "contestEnd": "2026-06-29 13:05:00",
+  "index": "D",
+  "title": "76-я задача на OEIS",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/problem/D",
+  "solved": true,
+  "solvedAt": "29.06.2026 11:37",
+  "solvedKind": "contest",
+  "points": 3,
+  "submission": {
+    "id": "380569449",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/submission/380569449",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "62 мс",
+    "memory": "0 КБ",
+    "solutionFile": "solution_380569449.cpp"
+  }
+}

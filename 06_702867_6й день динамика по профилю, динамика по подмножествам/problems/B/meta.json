@@ -1,0 +1,22 @@
+{
+  "contestId": "702867",
+  "contestTitle": "6й день динамика по профилю, динамика по подмножествам",
+  "contestStart": "08.07.2026\n12:10",
+  "contestEnd": "2026-07-08 14:10:00",
+  "index": "B",
+  "title": "Задача коммивояжёра",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/702867/problem/B",
+  "solved": true,
+  "solvedAt": "08.07.2026 13:30",
+  "solvedKind": "contest",
+  "points": 3,
+  "submission": {
+    "id": "381706642",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/702867/submission/381706642",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "437 мс",
+    "memory": "78300 КБ",
+    "solutionFile": "solution_381706642.cpp"
+  }
+}

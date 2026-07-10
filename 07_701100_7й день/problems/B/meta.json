@@ -1,0 +1,22 @@
+{
+  "contestId": "701100",
+  "contestTitle": "7й день",
+  "contestStart": "09.07.2026\n10:10",
+  "contestEnd": "2026-07-09 12:25:00",
+  "index": "B",
+  "title": "Максим и квадрат",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701100/problem/B",
+  "solved": true,
+  "solvedAt": "09.07.2026 11:20",
+  "solvedKind": "contest",
+  "points": 3,
+  "submission": {
+    "id": "381820373",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/701100/submission/381820373",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "468 мс",
+    "memory": "200 КБ",
+    "solutionFile": "solution_381820373.cpp"
+  }
+}

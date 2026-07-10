@@ -1,0 +1,22 @@
+{
+  "contestId": "700914",
+  "contestTitle": "1й день",
+  "contestStart": "29.06.2026\n11:05",
+  "contestEnd": "2026-06-29 13:05:00",
+  "index": "G",
+  "title": "77-я задача про дерево?",
+  "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/problem/G",
+  "solved": true,
+  "solvedAt": "29.06.2026 12:54",
+  "solvedKind": "contest",
+  "points": 3,
+  "submission": {
+    "id": "380576643",
+    "url": "https://mai2026summer.contest.codeforces.com/group/FsKtwvFrin/contest/700914/submission/380576643",
+    "language": "C++20 (GCC 13-64)",
+    "verdict": "Полное решение",
+    "time": "125 мс",
+    "memory": "0 КБ",
+    "solutionFile": "solution_380576643.cpp"
+  }
+}
